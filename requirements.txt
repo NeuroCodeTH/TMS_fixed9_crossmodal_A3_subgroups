@@ -1,0 +1,6 @@
+numpy>=1.22
+pandas>=1.5
+scipy>=1.10
+openpyxl>=3.1.0
+# Optional, only for audit_pet.py or rebuilding the NIfTI with reference.py
+nibabel>=5.0
